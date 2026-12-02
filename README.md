@@ -11,6 +11,8 @@ Designed by Nour Eldin Salah — a sadaqah jariyah for his parents, may God forg
 
 ▶️ **العب مباشرة في المتصفح / Play in the browser:** https://nourmarzouka.github.io/letter-room-game/
 
+⬇️ **تحميل للعب بدون إنترنت / Download for offline play:** https://nourmarzouka.github.io/letter-room-game/portable/LetterRoom.html
+
 بدون إنترنت: افتح الملف [`portable/LetterRoom.html`](portable/LetterRoom.html) في أي متصفح، على الهاتف أو الكمبيوتر.
 Offline: open [`portable/LetterRoom.html`](portable/LetterRoom.html) in any browser, on a phone or a computer.
 
